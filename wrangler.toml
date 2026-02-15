@@ -1,0 +1,4 @@
+# Cloudflare Pages configuration
+# https://developers.cloudflare.com/pages/platform/build-configuration/
+
+pages_build_output_dir = "public"
